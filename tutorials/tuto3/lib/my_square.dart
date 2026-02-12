@@ -1,0 +1,24 @@
+import 'package:flutter/cupertino.dart';
+
+import 'main.dart';
+
+class MySquare extends StatelessWidget {
+  final String color;
+
+  const MySquare({super.key, required this.color});
+
+  @override
+  Widget build(BuildContext context) {
+    return Expanded(
+      child: Center(
+        // Affiche un carré avec la couleur
+        // en paramètre du contructeur
+        child: Container(
+          width: 100,
+          height: 100,
+          color: getColorValue(color),
+        ),
+      ),
+    );
+  }
+}
